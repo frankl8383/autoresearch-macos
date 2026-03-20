@@ -1,4 +1,5 @@
 commit	val_bpb	memory_gb	status	description
 8b778a0	1.459847	0.0	keep	baseline on macOS MPS
 1590d12	0.000000	0.0	crash	device batch 32 caused severe MPS throughput collapse and timeout risk
-4be9f66	1.489041	0.0	discard	shorter warmdown and nonzero final LR hurt val_bpb
+4be9f66	1.489041	0.0	keep	shorter warmdown and nonzero final LR improved current-state val_bpb
+4305cb8	1.520961	0.0	discard	baseline rerun under current machine state to refresh comparison
