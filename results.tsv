@@ -11,3 +11,4 @@ ba037dd	1.404959	0.0	keep	reduce Muon weight decay to 0.1 on the 32K total-batch
 d0df5ad	1.476217	0.0	discard	add a 5th layer while keeping width at 256
 32d4152	1.453702	0.0	discard	reduce Muon matrix learning rate to 0.03
 3af0d73	1.446709	0.0	discard	shorten warmdown to 20 percent
+cd602c8	1.438998	0.0	discard	lengthen warmdown to 30 percent
