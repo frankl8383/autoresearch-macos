@@ -4,3 +4,4 @@ commit	val_bpb	memory_gb	status	description
 4be9f66	1.489041	0.0	keep	shorter warmdown and nonzero final LR improved current-state val_bpb
 4305cb8	1.520961	0.0	discard	baseline rerun under current machine state to refresh comparison
 5b49abf	1.433294	0.0	keep	reduce total batch size to 32K tokens for more optimizer updates
+ba037dd	1.404959	0.0	keep	reduce Muon weight decay to 0.1 on the 32K total-batch setup
