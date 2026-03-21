@@ -12,3 +12,4 @@ d0df5ad	1.476217	0.0	discard	add a 5th layer while keeping width at 256
 32d4152	1.453702	0.0	discard	reduce Muon matrix learning rate to 0.03
 3af0d73	1.446709	0.0	discard	shorten warmdown to 20 percent
 cd602c8	1.438998	0.0	discard	lengthen warmdown to 30 percent
+1148e18	1.430391	0.0	discard	increase embedding LR to 0.7
