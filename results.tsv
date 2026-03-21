@@ -6,3 +6,4 @@ commit	val_bpb	memory_gb	status	description
 5b49abf	1.433294	0.0	keep	reduce total batch size to 32K tokens for more optimizer updates
 ba037dd	1.404959	0.0	keep	reduce Muon weight decay to 0.1 on the 32K total-batch setup
 844ef98	1.398259	0.0	keep	confirmation rerun of current best config
+186b193	1.444175	0.0	discard	reduce Muon weight decay to 0.05
