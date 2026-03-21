@@ -7,3 +7,4 @@ commit	val_bpb	memory_gb	status	description
 ba037dd	1.404959	0.0	keep	reduce Muon weight decay to 0.1 on the 32K total-batch setup
 844ef98	1.398259	0.0	keep	confirmation rerun of current best config
 186b193	1.444175	0.0	discard	reduce Muon weight decay to 0.05
+61bb12d	1.436366	0.0	discard	increase Muon matrix learning rate to 0.05
