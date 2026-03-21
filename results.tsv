@@ -9,3 +9,4 @@ ba037dd	1.404959	0.0	keep	reduce Muon weight decay to 0.1 on the 32K total-batch
 186b193	1.444175	0.0	discard	reduce Muon weight decay to 0.05
 61bb12d	1.436366	0.0	discard	increase Muon matrix learning rate to 0.05
 d0df5ad	1.476217	0.0	discard	add a 5th layer while keeping width at 256
+32d4152	1.453702	0.0	discard	reduce Muon matrix learning rate to 0.03
