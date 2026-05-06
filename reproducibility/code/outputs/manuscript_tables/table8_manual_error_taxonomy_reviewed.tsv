@@ -1,0 +1,6 @@
+decision	manuscript_use	needs_full_abstract	n
+confirmed	main_text_example	no	6
+confirmed	supplementary_table_only	no	5
+needs_full_abstract	needs_more_review	yes	10
+revise	supplementary_table_only	no	2
+revise	supplementary_table_only	yes	1

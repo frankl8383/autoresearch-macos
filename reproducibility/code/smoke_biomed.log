@@ -1,0 +1,29 @@
+Environment verified: macOS detected with Metal (MPS) hardware acceleration available.
+
+Vocab size: 4,096
+Model config: {'sequence_len': 1024, 'vocab_size': 4096, 'n_layer': 4, 'n_head': 2, 'n_kv_head': 2, 'n_embd': 256, 'window_pattern': 'L'}
+Parameter counts:
+  wte                     : 1,048,576
+  value_embeds            : 2,097,152
+  lm_head                 : 1,048,576
+  transformer_matrices    : 3,145,856
+  scalars                 : 8
+  total                   : 7,340,168
+Estimated FLOPs per token: 3.774950e+07
+Scaling AdamW LRs by 1/sqrt(256/768) = 1.732051
+Time budget: 5s
+Gradient accumulation steps: 4
+step 00000 (0.0%) | loss: 8.318488 | lrm: 1.00 | dt: 1910ms | tok/sec: 34,303 | mfu: 0.1% | epoch: 1 | remaining: 5s    step 00001 (0.0%) | loss: 7.732619 | lrm: 1.00 | dt: 1442ms | tok/sec: 45,460 | mfu: 0.2% | epoch: 1 | remaining: 5s    step 00002 (0.0%) | loss: 7.005272 | lrm: 1.00 | dt: 1447ms | tok/sec: 45,299 | mfu: 0.2% | epoch: 1 | remaining: 5s    step 00003 (0.0%) | loss: 6.243418 | lrm: 1.00 | dt: 1436ms | tok/sec: 45,633 | mfu: 0.2% | epoch: 2 | remaining: 5s    step 00004 (0.0%) | loss: 5.565879 | lrm: 1.00 | dt: 1437ms | tok/sec: 45,609 | mfu: 0.2% | epoch: 2 | remaining: 5s    step 00005 (0.0%) | loss: 5.850910 | lrm: 1.00 | dt: 1438ms | tok/sec: 45,567 | mfu: 0.2% | epoch: 2 | remaining: 5s    step 00006 (0.0%) | loss: 5.135860 | lrm: 1.00 | dt: 1436ms | tok/sec: 45,650 | mfu: 0.2% | epoch: 2 | remaining: 5s    step 00007 (0.0%) | loss: 5.366960 | lrm: 1.00 | dt: 1436ms | tok/sec: 45,630 | mfu: 0.2% | epoch: 2 | remaining: 5s    step 00008 (0.0%) | loss: 4.727640 | lrm: 1.00 | dt: 1434ms | tok/sec: 45,693 | mfu: 0.2% | epoch: 3 | remaining: 5s    step 00009 (0.0%) | loss: 4.169387 | lrm: 1.00 | dt: 1441ms | tok/sec: 45,490 | mfu: 0.2% | epoch: 3 | remaining: 5s    step 00010 (0.0%) | loss: 3.731544 | lrm: 1.00 | dt: 1434ms | tok/sec: 45,696 | mfu: 0.2% | epoch: 3 | remaining: 5s    step 00011 (0.0%) | loss: 3.336334 | lrm: 1.00 | dt: 1437ms | tok/sec: 45,616 | mfu: 0.2% | epoch: 3 | remaining: 4s    step 00012 (28.7%) | loss: 2.969506 | lrm: 1.00 | dt: 1432ms | tok/sec: 45,772 | mfu: 0.2% | epoch: 4 | remaining: 2s    step 00013 (57.4%) | loss: 3.480007 | lrm: 0.85 | dt: 1434ms | tok/sec: 45,693 | mfu: 0.2% | epoch: 4 | remaining: 1s    step 00014 (86.1%) | loss: 3.084102 | lrm: 0.28 | dt: 1435ms | tok/sec: 45,669 | mfu: 0.2% | epoch: 4 | remaining: 0s    
+---
+val_bpb:          2.708381
+pubmedqa_acc:     0.600000
+pubmedqa_macro_f1: 0.250000
+pubmedqa_brier:   0.525395
+training_seconds: 5.7
+total_seconds:    25.3
+peak_vram_mb:     0.0
+mfu_percent:      0.22
+total_tokens_M:   1.0
+num_steps:        15
+num_params_M:     7.3
+depth:            4

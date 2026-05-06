@@ -1,0 +1,6 @@
+audit_bucket	primary_error_type	gold_label	n	mean_delta_correct_agent_minus_random	mean_agent_flip_rate	example_pmids
+agent_and_random_both_wrong	maybe_label_ambiguity	maybe	2	0.1	0.2	19351635,27184293
+agent_corrected_no_example	random_yes_collapse_corrected_by_agent	no	7	0.7428571428571429	0.2571428571428571	27554179,18435678,20304513,19459018,26113007
+agent_overcorrected_yes_example	agent_overcorrection_from_yes	yes	8	-0.775	0.29999999999999993	23999452,23972333,23453079,24191126,10430303
+seed_instability_maybe	seed_instability	maybe	2	0.0	0.4	20736672,16538201
+seed_instability_yes	seed_instability	yes	5	-0.6	0.44000000000000006	23224030,18568239,23379759,21951591,15483019

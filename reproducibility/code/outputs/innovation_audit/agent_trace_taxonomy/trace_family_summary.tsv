@@ -1,0 +1,6 @@
+search_group	intervention_family	n	keep_rate	best_val_bpb	best_acc	best_macro_f1	best_brier	macro_f1_bpb_conflict_rate
+agent	auxiliary_objective	4	0.25	1.763899	0.54	0.402165	0.596773	0.25
+manual	architecture	1	0.0	2.591459	0.533333	0.350563	0.742039	1.0
+manual	baseline	1	1.0	2.396699	0.526667	0.319719	0.647955	0.0
+manual	learning_rate_schedule	4	0.5	2.305425	0.533333	0.330749	0.596628	0.75
+random	random_hyperparameter_search	24	0.08333333333333333	1.802148	0.586667	0.426346	0.553283	1.0

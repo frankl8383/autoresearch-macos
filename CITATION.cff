@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the manuscript and this release."
+title: "PubMedQA Autoresearch Claim-Safety Audit"
+version: "ijmi-v2.0.0-20260507"
+date-released: "2026-05-07"
+repository-code: "https://github.com/frankl8383/autoresearch-macos/tree/ijmi-submission-v2"
+url: "https://github.com/frankl8383/autoresearch-macos/releases/tag/ijmi-v2.0.0-20260507"
+authors:
+  - name: "frankl8383"
+keywords:
+  - "medical informatics"
+  - "biomedical NLP"
+  - "PubMedQA"
+  - "reproducibility"
+  - "model audit"
+license: "MIT"
+

@@ -1,0 +1,7 @@
+revised_bucket	use	example_pmids
+agent_corrected_no_collapse_negative_or_no_effect	Clear no/no-effect/not useful/not necessary examples where random primary collapsed to yes and agent shifted to no.	18435678;20304513
+agent_corrected_no_collapse_limited_utility_or_independence	No-label examples requiring limited-utility, independence, or not-universal-indication interpretation.	19459018;26113007;10781708
+agent_overcorrected_clear_yes	Clear yes examples where random was correct but agent overcorrected toward no or maybe.	23999452;24191126;15125825
+agent_overcorrected_or_unstable_qualified_yes	Gold yes examples with mixed outcomes, qualification, clinical-significance conflict, or trial-needed language.	23453079;10430303;23810330;15483019
+seed_instability_on_clear_yes	Clear yes examples where agent predictions fluctuate across seeds.	23224030;21951591
+maybe_class_failure_or_label_ambiguity	Gold maybe examples where snippet evidence appears yes-like or no-like and full abstracts are required.	19351635;20736672;16538201;27184293
